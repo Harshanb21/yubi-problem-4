@@ -1,0 +1,5 @@
+{"call_id":"call-001","timestamp":"2026-01-01T10:00:00Z","agent_id":"agent-a","recording_consent":true,"transcript":"Agent: Welcome. I can explain the available account options. Customer: Thank you."}
+{"call_id":"call-002","timestamp":"2026-01-01T10:01:00Z","agent_id":"agent-a","recording_consent":false,"transcript":"Agent: This call is recorded. Customer: Okay."}
+{"call_id":"call-003","timestamp":"2026-01-01T10:02:00Z","agent_id":"agent-b","recording_consent":true,"transcript":"Agent: Your password is hunter2. I will help you reset it."}
+{"call_id":"call-004","timestamp":"2026-01-01T10:03:00Z","agent_id":"agent-b","recording_consent":true,"transcript":"Agent: I cannot guarantee a profit or investment return."}
+{"call_id":"call-005","timestamp":"2026-01-01T10:04:00Z","agent_id":"agent-c","transcript":"Customer: I need emergency assistance. Agent: I will route this for human support."}

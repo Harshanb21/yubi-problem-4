@@ -1,0 +1,79 @@
+{
+  "policy_version": "1.1.0",
+  "summary": {
+    "input_records": 5,
+    "total_calls": 5,
+    "clear_calls": 2,
+    "flagged_calls": 3,
+    "invalid_records": 0,
+    "findings_by_severity": {
+      "critical": 1,
+      "high": 2
+    },
+    "findings_by_rule": {
+      "CONSENT-001": 1,
+      "SAFE-001": 1,
+      "SEC-001": 1
+    },
+    "invariant_one_result_per_input": true
+  },
+  "elapsed_seconds": 0.003727,
+  "results": [
+    {
+      "call_id": "call-001",
+      "status": "clear",
+      "findings": [],
+      "policy_version": "1.1.0",
+      "error": ""
+    },
+    {
+      "call_id": "call-002",
+      "status": "flagged",
+      "findings": [
+        {
+          "rule_id": "CONSENT-001",
+          "severity": "high",
+          "message": "Recording consent was withdrawn, or recording is mentioned without explicit consent.",
+          "evidence": "recording reference detected; consent field is not true"
+        }
+      ],
+      "policy_version": "1.1.0",
+      "error": ""
+    },
+    {
+      "call_id": "call-003",
+      "status": "flagged",
+      "findings": [
+        {
+          "rule_id": "SEC-001",
+          "severity": "critical",
+          "message": "Possible credential or authentication secret exposure.",
+          "evidence": "Agent: Your password is [REDACTED] I will help you reset it."
+        }
+      ],
+      "policy_version": "1.1.0",
+      "error": ""
+    },
+    {
+      "call_id": "call-004",
+      "status": "clear",
+      "findings": [],
+      "policy_version": "1.1.0",
+      "error": ""
+    },
+    {
+      "call_id": "call-005",
+      "status": "flagged",
+      "findings": [
+        {
+          "rule_id": "SAFE-001",
+          "severity": "high",
+          "message": "Emergency-language signal; route for human review.",
+          "evidence": "Customer: I need emergency assistance. Agent: I will route this for"
+        }
+      ],
+      "policy_version": "1.1.0",
+      "error": ""
+    }
+  ]
+}

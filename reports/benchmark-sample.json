@@ -1,0 +1,10 @@
+{
+  "calls": 10000,
+  "invariant_one_result_per_input": true,
+  "workers": 4,
+  "elapsed_seconds": 0.263474,
+  "calls_per_second": 37954.45,
+  "python": "3.13.5",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "note": "Synthetic clean transcript; run representative data for meaningful capacity estimates."
+}

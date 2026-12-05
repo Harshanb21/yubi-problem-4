@@ -1,0 +1,29 @@
+test_audit_cli_writes_report (test_cli.CliTests.test_audit_cli_writes_report) ... ok
+test_duplicate_call_ids_are_not_silently_dropped (test_engine.EngineTests.test_duplicate_call_ids_are_not_silently_dropped) ... ok
+test_empty_batch (test_engine.EngineTests.test_empty_batch) ... ok
+test_invalid_consent_type_rejected (test_engine.EngineTests.test_invalid_consent_type_rejected) ... ok
+test_invalid_optional_field_types_rejected (test_engine.EngineTests.test_invalid_optional_field_types_rejected) ... ok
+test_invariant_detects_missing_result (test_engine.EngineTests.test_invariant_detects_missing_result) ... ok
+test_malformed_json_is_result_not_crash (test_engine.EngineTests.test_malformed_json_is_result_not_crash) ... ok
+test_non_object_rejected (test_engine.EngineTests.test_non_object_rejected) ... ok
+test_one_result_per_input_and_order_preserved (test_engine.EngineTests.test_one_result_per_input_and_order_preserved) ... ok
+test_schema_validation (test_engine.EngineTests.test_schema_validation) ... ok
+test_workers_must_be_positive (test_engine.EngineTests.test_workers_must_be_positive) ... ok
+test_clean_call_has_no_findings (test_policy.PolicyTests.test_clean_call_has_no_findings) ... ok
+test_empty_transcript_is_valid_and_clear (test_policy.PolicyTests.test_empty_transcript_is_valid_and_clear) ... ok
+test_financial_disclaimer_is_not_flagged (test_policy.PolicyTests.test_financial_disclaimer_is_not_flagged) ... ok
+test_guarantee_in_same_transcript_still_flags_positive_claim (test_policy.PolicyTests.test_guarantee_in_same_transcript_still_flags_positive_claim) ... ok
+test_guaranteed_profit_claim_is_flagged (test_policy.PolicyTests.test_guaranteed_profit_claim_is_flagged) ... ok
+test_multiple_rules_can_fire (test_policy.PolicyTests.test_multiple_rules_can_fire) ... ok
+test_other_financial_disclaimers_are_not_flagged (test_policy.PolicyTests.test_other_financial_disclaimers_are_not_flagged) ... ok
+test_pii_is_flagged_and_redacted (test_policy.PolicyTests.test_pii_is_flagged_and_redacted) ... ok
+test_recording_denied_is_flagged (test_policy.PolicyTests.test_recording_denied_is_flagged) ... ok
+test_recording_with_consent_is_not_flagged (test_policy.PolicyTests.test_recording_with_consent_is_not_flagged) ... ok
+test_recording_without_consent_is_flagged (test_policy.PolicyTests.test_recording_without_consent_is_flagged) ... ok
+test_secret_is_flagged_and_redacted (test_policy.PolicyTests.test_secret_is_flagged_and_redacted) ... ok
+test_withdrawn_consent_is_flagged_even_if_field_is_stale (test_policy.PolicyTests.test_withdrawn_consent_is_flagged_even_if_field_is_stale) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 0.901s
+
+OK
